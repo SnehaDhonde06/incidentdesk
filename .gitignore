@@ -1,0 +1,9 @@
+cd incidentdesk
+echo node_modules> .gitignore
+echo .env>> .gitignore
+echo dist>> .gitignore
+git add .
+git commit -m "MERN Application"
+git branch -M main
+git remote add origin https://github.com/YOUR_USERNAME/incidentdesk.git
+git push -u origin main
