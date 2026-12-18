@@ -64,6 +64,7 @@ export default function Register() {
           <select name="role" value={form.role} onChange={handleChange}>
             <option value="engineer">Engineer (create and update incidents)</option>
             <option value="viewer">Viewer (read-only)</option>
+            <option value="admin">Admin</option>
           </select>
         </label>
 
