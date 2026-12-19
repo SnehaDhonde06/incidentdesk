@@ -151,11 +151,11 @@ Full details: [docs/API.md](docs/API.md). Postman collection: [postman/](postman
 
 | Dashboard | Incidents |
 |---|---|
-| ![Dashboard](docs/screenshots/03-dashboard.png) | ![Incidents](docs/screenshots/04-incidents.png) |
+| ![Dashboard](docs/screenshots/03-dashboard.png(2).png | ![Incidents](docs/screenshots/04-incidents.png.png) |
 
 | Create incident | Mobile |
 |---|---|
-| ![Create](docs/screenshots/05-create-modal.png) | ![Mobile](docs/screenshots/07-mobile.png) |
+| ![Create](docs/screenshots/05-create-modal.png.png) | ![Mobile](docs/screenshots/07-mobile.png.png) |
 
 More in [docs/screenshots](docs/screenshots/).
 
