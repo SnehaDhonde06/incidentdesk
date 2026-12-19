@@ -2,7 +2,7 @@
 
 A full-stack incident management dashboard built with the MERN stack. Teams can log, assign and track service incidents, and see analytics such as incident trends, severity breakdown and average resolution time.
 
-**Live demo / video:** <<demo link>>
+**Live demo / video: https://drive.google.com/file/d/1LQLJ15UJouCfHnbKtlEIU8sCnqxnwuqT/view?usp=drivesdk
 
 ## The problem it solves
 
